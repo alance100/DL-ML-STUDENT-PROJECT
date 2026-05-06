@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ML DL Student Performance Prediction</title>
+  <meta name="description" content="MindScope AI – Student Performance and Mental Health Prediction System. A hybrid AI model combining deep learning and machine learning for real-time student well-being insights." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-icon">🧠</span>
+        <span class="logo-text">ML DL <span class="accent">Student Prediction</span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#intro">Intro</a></li>
+        <li><a href="#objectives">Objectives</a></li>
+        <li><a href="#data">Data</a></li>
+        <li><a href="#tech">Tech Stack</a></li>
+        <li><a href="#algorithms">Algorithms</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pages">Pages</a></li>
+        <li><a href="#analytics">Analytics</a></li>
+        <li><a href="#ai-features">AI Features</a></li>
+        <li><a href="#integration">Integration</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#conclusion">Conclusion</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge animate-fade-in">🎓 Final Year Project Presentation</div>
+      <h1 class="hero-title animate-slide-up">
+        <span class="gradient-text">ML DL Student</span>
+      </h1>
+      <p class="hero-subtitle animate-slide-up delay-1">Performance Prediction — AI-Powered Mental Health & Academic Analytics</p>
+      <p class="hero-desc animate-slide-up delay-2">
+        A Hybrid Intelligence System combining Deep Learning & Machine Learning<br />
+        for Real-Time Insights into Student Well-being
+      </p>
+      <div class="hero-buttons animate-fade-in delay-3">
+        <a href="dashboard.html" class="btn btn-primary">🚀 Let’s get started</a>
+        <a href="#intro" class="btn btn-ghost">Explore Project</a>
+      </div>
+      <div class="hero-stats animate-fade-in delay-3">
+        <div class="stat-card">
+          <span class="stat-num">8+</span>
+          <span class="stat-label">AI Models</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">7</span>
+          <span class="stat-label">Key Features</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">Real-Time</span>
+          <span class="stat-label">Emotion Detection</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Section 1: Introduction & Motivation -->
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01 / Introduction</span>
+        <h2 class="section-title">The Problem We're Solving</h2>
+        <p class="section-desc">Good morning respected teachers and everyone present here. Today I am presenting our project — <strong>MindScope AI</strong>.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="glass-card reveal delay-1">
+          <div class="card-icon">⚡</div>
+          <h3>The Growing Crisis</h3>
+          <p>In today's fast-paced world, both students and professionals are constantly under pressure to perform — leading to stress, burnout, anxiety, and lack of focus.</p>
+        </div>
+        <div class="glass-card reveal delay-2">
+          <div class="card-icon">🔗</div>
+          <h3>The Missing Link</h3>
+          <p>Existing systems only track academic performance <em>or</em> mental health separately. There is no system that connects emotions with performance in real time.</p>
+        </div>
+      </div>
+      <div class="problem-statement reveal delay-3">
+        <div class="ps-icon">💡</div>
+        <div class="ps-text">
+          <h3>Our Solution</h3>
+          <p><strong>MindScope AI</strong> — a system that analyzes emotions and predicts performance together in real time, bridging the critical gap between mental health and academic success.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Objectives -->
+  <section class="section section-alt" id="objectives">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02 / Objectives</span>
+        <h2 class="section-title">What We Set Out to Achieve</h2>
+        <p class="section-desc">Four core objectives that define MindScope AI's mission.</p>
+      </div>
+      <div class="objectives-list">
+        <div class="objective-item reveal delay-1">
+          <div class="obj-number">01</div>
+          <div class="obj-icon">📸</div>
+          <div class="obj-content">
+            <h3>Real-Time Emotion Detection</h3>
+            <p>Detect user emotions in real time using a webcam feed, analyzing facial expressions for accurate emotional state recognition.</p>
+          </div>
+        </div>
+        <div class="objective-item reveal delay-2">
+          <div class="obj-number">02</div>
+          <div class="obj-icon">📊</div>
+          <div class="obj-content">
+            <h3>Performance & Stress Prediction</h3>
+            <p>Predict academic performance, stress levels, and burnout probability using advanced machine learning models.</p>
+          </div>
+        </div>
+        <div class="objective-item reveal delay-3">
+          <div class="obj-number">03</div>
+          <div class="obj-icon">📈</div>
+          <div class="obj-content">
+            <h3>Trend Analysis Over Time</h3>
+            <p>Analyze emotional and performance trends over days and weeks to identify patterns and early warning signs.</p>
+          </div>
+        </div>
+        <div class="objective-item reveal delay-4">
+          <div class="obj-number">04</div>
+          <div class="obj-icon">🤖</div>
+          <div class="obj-content">
+            <h3>Personalized Recommendations</h3>
+            <p>Provide actionable, personalized AI-driven recommendations to help users improve their mental state and productivity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Data Used -->
+  <section class="section" id="data">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03 / Dataset</span>
+        <h2 class="section-title">Data Used to Build MindScope AI</h2>
+        <p class="section-desc">Two types of data power our intelligent prediction system.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="data-card reveal delay-1">
+          <div class="data-card-header">
+            <div class="data-type-badge">Image Data</div>
+            <div class="data-icon">🖼️</div>
+          </div>
+          <h3>FER2013 Dataset</h3>
+          <p>Thousands of labeled facial images used to train our emotion recognition CNN model.</p>
+          <div class="emotion-tags">
+            <span class="emotion-tag happy">😊 Happy</span>
+            <span class="emotion-tag sad">😢 Sad</span>
+            <span class="emotion-tag angry">😠 Angry</span>
+            <span class="emotion-tag neutral">😐 Neutral</span>
+            <span class="emotion-tag fear">😨 Fear</span>
+            <span class="emotion-tag surprise">😮 Surprise</span>
+          </div>
+          <div class="data-note">Industry-standard benchmark dataset for facial expression recognition</div>
+        </div>
+        <div class="data-card reveal delay-2">
+          <div class="data-card-header">
+            <div class="data-type-badge tabular">Tabular Data</div>
+            <div class="data-icon">📋</div>
+          </div>
+          <h3>Synthetic Lifestyle Data</h3>
+          <p>Generated synthetic data simulating real-world student lifestyle conditions safely and ethically.</p>
+          <div class="data-features">
+            <div class="data-feature"><span class="df-dot"></span>Sleep Hours</div>
+            <div class="data-feature"><span class="df-dot"></span>Study / Work Hours</div>
+            <div class="data-feature"><span class="df-dot"></span>Screen Time</div>
+            <div class="data-feature"><span class="df-dot"></span>Physical Activity</div>
+            <div class="data-feature"><span class="df-dot"></span>Stress Indicators</div>
+            <div class="data-feature"><span class="df-dot"></span>GPA / KPI Scores</div>
+          </div>
+          <div class="data-note">Synthetic data used to protect student privacy while simulating real conditions</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Tech Stack -->
+  <section class="section section-alt" id="tech">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04 / Technology Stack</span>
+        <h2 class="section-title">Built with Modern & Scalable Technologies</h2>
+        <p class="section-desc">A production-grade tech stack ensuring performance, scalability, and portability.</p>
+      </div>
+      <div class="tech-grid">
+        <div class="tech-card reveal delay-1">
+          <div class="tech-logo react">⚛️</div>
+          <h3>React</h3>
+          <p class="tech-role">Frontend</p>
+          <p>Interactive, dynamic user interface with real-time data visualization and responsive dashboards.</p>
+        </div>
+        <div class="tech-card reveal delay-2">
+          <div class="tech-logo fastapi">⚡</div>
+          <h3>FastAPI</h3>
+          <p class="tech-role">Backend</p>
+          <p>High-performance Python API framework handling ML model inference, authentication, and data flow.</p>
+        </div>
+        <div class="tech-card reveal delay-3">
+          <div class="tech-logo postgres">🐘</div>
+          <h3>PostgreSQL</h3>
+          <p class="tech-role">Database</p>
+          <p>Reliable relational database storing user profiles, performance history, and trend analytics.</p>
+        </div>
+        <div class="tech-card reveal delay-4">
+          <div class="tech-logo docker">🐳</div>
+          <h3>Docker</h3>
+          <p class="tech-role">Deployment</p>
+          <p>Containerized deployment making the entire system portable, consistent, and easy to run anywhere.</p>
+        </div>
+      </div>
+      <div class="tech-stack-flow reveal delay-5">
+        <div class="flow-step">User (Webcam)</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">React Frontend</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">FastAPI Backend</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">ML/DL Models</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">PostgreSQL DB</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Algorithms -->
+  <section class="section" id="algorithms">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05 / AI Models & Algorithms</span>
+        <h2 class="section-title">The Intelligence Behind MindScope AI</h2>
+        <p class="section-desc">A multi-layered hybrid AI architecture combining four powerful techniques.</p>
+      </div>
+
+      <!-- Hybrid Model Banner -->
+      <div class="hybrid-banner reveal">
+        <div class="hb-left">
+          <span class="hb-label">Deep Learning</span>
+          <span class="hb-sub">Unstructured Data (Images)</span>
+        </div>
+        <div class="hb-plus">+</div>
+        <div class="hb-right">
+          <span class="hb-label">Machine Learning</span>
+          <span class="hb-sub">Structured Data (Numbers)</span>
+        </div>
+        <div class="hb-equals">=</div>
+        <div class="hb-result">
+          <span class="hb-label gradient-text">Hybrid AI Model</span>
+          <span class="hb-sub">Better Accuracy + Meaningful Insights</span>
+        </div>
+      </div>
+
+      <div class="algo-grid">
+        <div class="algo-card reveal delay-1">
+          <div class="algo-header">
+            <div class="algo-badge cnn">CNN</div>
+            <div class="algo-icon">🧬</div>
+          </div>
+          <h3>Convolutional Neural Network</h3>
+          <p class="algo-purpose">Emotion Detection from Facial Images</p>
+          <ul class="algo-reasons">
+            <li>Specifically designed for image processing</li>
+            <li>Auto-detects eyes, expressions, micro-patterns</li>
+            <li>Outputs probability scores per emotion</li>
+          </ul>
+          <div class="algo-output">
+            <span class="output-label">Output:</span>
+            <span class="output-val">Happy 87% | Sad 5% | Neutral 8%</span>
+          </div>
+        </div>
+
+        <div class="algo-card reveal delay-2">
+          <div class="algo-header">
+            <div class="algo-badge ensemble">Ensemble</div>
+            <div class="algo-icon">🎯</div>
+          </div>
+          <h3>Ensemble ML Model</h3>
+          <p class="algo-purpose">Performance & Stress Prediction</p>
+          <div class="ensemble-models">
+            <span class="em-tag">XGBoost</span>
+            <span class="em-plus">+</span>
+            <span class="em-tag">Random Forest</span>
+            <span class="em-plus">+</span>
+            <span class="em-tag">SVR</span>
+          </div>
+          <ul class="algo-reasons">
+            <li>Combining models improves accuracy</li>
+            <li>Reduces overfitting significantly</li>
+            <li>More reliable predictions overall</li>
+          </ul>
+          <div class="algo-output">
+            <span class="output-label">Predicts:</span>
+            <span class="output-val">GPA · Stress Index · Burnout % · Productivity</span>
+          </div>
+        </div>
+
+        <div class="algo-card reveal delay-3">
+          <div class="algo-header">
+            <div class="algo-badge lstm">LSTM</div>
+            <div class="algo-icon">📉</div>
+          </div>
+          <h3>Long Short-Term Memory</h3>
+          <p class="algo-purpose">Temporal Trend Analysis</p>
+          <ul class="algo-reasons">
+            <li>Designed for sequential/time-series data</li>
+            <li>Detects motivation trends over time</li>
+            <li>Tracks emotional changes across weeks</li>
+          </ul>
+          <div class="algo-output">
+            <span class="output-label">Analyzes:</span>
+            <span class="output-val">Weekly patterns, burnout progression</span>
+          </div>
+        </div>
+
+        <div class="algo-card reveal delay-4">
+          <div class="algo-header">
+            <div class="algo-badge shap">SHAP</div>
+            <div class="algo-icon">🔍</div>
+          </div>
+          <h3>SHAP Explainability</h3>
+          <p class="algo-purpose">Model Transparency & Insights</p>
+          <ul class="algo-reasons">
+            <li>Shows which factors affect results</li>
+            <li>Makes AI decisions transparent</li>
+            <li>Builds user trust in predictions</li>
+          </ul>
+          <div class="algo-output">
+            <span class="output-label">Example:</span>
+            <span class="output-val">Sleep → 40% impact · Screen time → +stress</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: System Flow -->
+  <section class="section section-alt" id="flow">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">06 / System Flow</span>
+        <h2 class="section-title">How MindScope AI Works</h2>
+        <p class="section-desc">A seamless 6-step pipeline from webcam to personalized recommendations.</p>
+      </div>
+      <div class="flow-pipeline">
+        <div class="pipeline-step reveal delay-1">
+          <div class="ps-circle">📷</div>
+          <div class="ps-content">
+            <h4>Step 1</h4>
+            <p>Webcam captures user's face in real time</p>
+          </div>
+        </div>
+        <div class="pipeline-connector reveal delay-1"></div>
+        <div class="pipeline-step reveal delay-2">
+          <div class="ps-circle">🧬</div>
+          <div class="ps-content">
+            <h4>Step 2</h4>
+            <p>CNN model detects emotion from facial image</p>
+          </div>
+        </div>
+        <div class="pipeline-connector reveal delay-2"></div>
+        <div class="pipeline-step reveal delay-3">
+          <div class="ps-circle">📝</div>
+          <div class="ps-content">
+            <h4>Step 3</h4>
+            <p>User enters lifestyle data (sleep, study, etc.)</p>
+          </div>
+        </div>
+        <div class="pipeline-connector reveal delay-3"></div>
+        <div class="pipeline-step reveal delay-4">
+          <div class="ps-circle">🎯</div>
+          <div class="ps-content">
+            <h4>Step 4</h4>
+            <p>ML Ensemble predicts performance & stress</p>
+          </div>
+        </div>
+        <div class="pipeline-connector reveal delay-4"></div>
+        <div class="pipeline-step reveal delay-5">
+          <div class="ps-circle">📉</div>
+          <div class="ps-content">
+            <h4>Step 5</h4>
+            <p>LSTM analyzes emotional trends over time</p>
+          </div>
+        </div>
+        <div class="pipeline-connector reveal delay-5"></div>
+        <div class="pipeline-step reveal delay-6">
+          <div class="ps-circle">💡</div>
+          <div class="ps-content">
+            <h4>Step 6</h4>
+            <p>System delivers insights, alerts & recommendations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Key Features -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">07 / Key Features</span>
+        <h2 class="section-title">What MindScope AI Offers</h2>
+        <p class="section-desc">Seven powerful features designed to transform student well-being monitoring.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal delay-1" id="feat-emotion">
+          <div class="fc-icon">📸</div>
+          <h3>Real-Time Emotion Detection</h3>
+          <p>Live webcam-based facial emotion recognition with instant feedback.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:95%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-2" id="feat-stress">
+          <div class="fc-icon">🔥</div>
+          <h3>Stress & Burnout Analysis</h3>
+          <p>Continuous monitoring of stress index and burnout probability scores.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:90%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-3" id="feat-reco">
+          <div class="fc-icon">🤝</div>
+          <h3>Personalized Recommendations</h3>
+          <p>AI-driven suggestions tailored to each user's unique performance profile.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:88%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-1" id="feat-dash">
+          <div class="fc-icon">📊</div>
+          <h3>Interactive Dashboards</h3>
+          <p>Beautiful visual analytics with charts, trends, and performance scores.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:92%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-2" id="feat-reports">
+          <div class="fc-icon">📋</div>
+          <h3>Weekly Performance Reports</h3>
+          <p>Detailed weekly summaries tracking progress and identifying improvement areas.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:85%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-3" id="feat-chat">
+          <div class="fc-icon">💬</div>
+          <h3>AI Chatbot Support</h3>
+          <p>24/7 intelligent chatbot providing mental health guidance and academic advice.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:80%"></div></div>
+        </div>
+        <div class="feature-card reveal delay-4" id="feat-auth">
+          <div class="fc-icon">🔒</div>
+          <h3>Secure Authentication</h3>
+          <p>Enterprise-grade security protecting sensitive student data and privacy.</p>
+          <div class="fc-bar"><div class="fc-fill" style="width:98%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 8: Platform Pages -->
+  <section class="section section-alt" id="pages">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">08 / Platform Pages</span>
+        <h2 class="section-title">Pages Built for Student Wellness</h2>
+        <p class="section-desc">Dedicated UI pages for profile, leaderboard, report downloads and theme control.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="glass-card reveal delay-1">
+          <div class="card-icon">👤</div>
+          <h3>Student Profile Page</h3>
+          <p>Edit name, course, semester and upload a photo in a dedicated profile view.</p>
+        </div>
+        <div class="glass-card reveal delay-2">
+          <div class="card-icon">🏆</div>
+          <h3>Leaderboard Page</h3>
+          <p>See anonymized peer comparison across wellness and academic scores.</p>
+        </div>
+        <div class="glass-card reveal delay-3">
+          <div class="card-icon">📄</div>
+          <h3>Progress Report PDF</h3>
+          <p>Download weekly report summaries with your trend data and insights.</p>
+        </div>
+        <div class="glass-card reveal delay-4">
+          <div class="card-icon">🌗</div>
+          <h3>Dark / Light Mode</h3>
+          <p>Toggle the UI theme for low-light comfort and better usability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 9: Analytics -->
+  <section class="section" id="analytics">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">09 / Analytics</span>
+        <h2 class="section-title">Insightful Student Analytics</h2>
+        <p class="section-desc">Rich analytics features that help students and faculty spot patterns faster.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="glass-card reveal delay-1">
+          <div class="card-icon">📅</div>
+          <h3>Weekly Trend Summary</h3>
+          <p>Auto-generated insight cards highlight weekly patterns for sleep, stress, and performance.</p>
+        </div>
+        <div class="glass-card reveal delay-2">
+          <div class="card-icon">📌</div>
+          <h3>Prediction History Log</h3>
+          <p>Save and compare past predictions to track progress over time.</p>
+        </div>
+        <div class="glass-card reveal delay-3">
+          <div class="card-icon">📈</div>
+          <h3>Radar Chart</h3>
+          <p>Visualize all four prediction scores in one clear radar chart overview.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 10: AI Features -->
+  <section class="section section-alt" id="ai-features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">10 / AI Features</span>
+        <h2 class="section-title">AI-Powered Support Tools</h2>
+        <p class="section-desc">A smarter student experience with planning, journaling and wellness tracking.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="glass-card reveal delay-1">
+          <div class="card-icon">🗓️</div>
+          <h3>Study Planner</h3>
+          <p>AI-generated daily schedule recommendations based on your current predictions.</p>
+        </div>
+        <div class="glass-card reveal delay-2">
+          <div class="card-icon">📝</div>
+          <h3>Journaling Section</h3>
+          <p>Daily mood journal with sentiment analysis to help track emotional health.</p>
+        </div>
+        <div class="glass-card reveal delay-3">
+          <div class="card-icon">😴</div>
+          <h3>Sleep Tracker</h3>
+          <p>Monitor sleep patterns over a week to better understand rest and recovery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 11: Integration -->
+  <section class="section" id="integration">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">11 / Integration</span>
+        <h2 class="section-title">Connected Well-being Ecosystem</h2>
+        <p class="section-desc">Seamless alerts, scheduling and faculty-level wellness oversight.</p>
+      </div>
+      <div class="cards-grid cards-2">
+        <div class="glass-card reveal delay-1">
+          <div class="card-icon">✉️</div>
+          <h3>Email Alerts</h3>
+          <p>Send notifications when stress or burnout risk crosses critical thresholds.</p>
+        </div>
+        <div class="glass-card reveal delay-2">
+          <div class="card-icon">📆</div>
+          <h3>Timetable / Calendar</h3>
+          <p>Integration with student schedules and calendar tools for smarter planning.</p>
+        </div>
+        <div class="glass-card reveal delay-3">
+          <div class="card-icon">🏫</div>
+          <h3>Faculty Dashboard</h3>
+          <p>Aggregated student wellness data for counselors and faculty decision-making.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 12: Impact -->
+  <section class="section section-alt" id="impact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">12 / Impact & Applications</span>
+        <h2 class="section-title">Who Benefits from MindScope AI?</h2>
+        <p class="section-desc">Three major groups that stand to transform their outcomes with our system.</p>
+      </div>
+      <div class="impact-cards">
+        <div class="impact-card reveal delay-1">
+          <div class="impact-emoji">🎓</div>
+          <h3>For Students</h3>
+          <div class="impact-tag student">Academic Excellence</div>
+          <ul class="impact-list">
+            <li>Improve academic performance</li>
+            <li>Early stress detection</li>
+            <li>Study habit optimization</li>
+            <li>Burnout prevention</li>
+          </ul>
+        </div>
+        <div class="impact-card impact-center reveal delay-2">
+          <div class="impact-emoji">💼</div>
+          <h3>For Professionals</h3>
+          <div class="impact-tag professional">Work-Life Balance</div>
+          <ul class="impact-list">
+            <li>Maintain work-life balance</li>
+            <li>Track productivity trends</li>
+            <li>Identify peak performance times</li>
+            <li>Prevent workplace burnout</li>
+          </ul>
+        </div>
+        <div class="impact-card reveal delay-3">
+          <div class="impact-emoji">🏛️</div>
+          <h3>For Institutions</h3>
+          <div class="impact-tag institution">Population Monitoring</div>
+          <ul class="impact-list">
+            <li>Monitor student well-being at scale</li>
+            <li>Identify at-risk students early</li>
+            <li>Data-driven interventions</li>
+            <li>Improve institutional outcomes</li>
+          </ul>
+        </div>
+      </div>
+      <div class="early-detection-banner reveal delay-4">
+        <div class="edb-icon">🚨</div>
+        <div class="edb-text">
+          <h3>Early Detection Saves Lives</h3>
+          <p>Identifying stress and burnout <em>before</em> they become critical is the most important advantage of MindScope AI — especially in today's high-pressure academic and professional environments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 13: Conclusion -->
+  <section class="section conclusion-section" id="conclusion">
+    <div class="conclusion-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">13 / Conclusion</span>
+        <h2 class="section-title">What We've Achieved</h2>
+      </div>
+      <div class="conclusion-summary reveal delay-1">
+        <div class="cs-row">
+          <div class="cs-pill">Deep Learning</div>
+          <div class="cs-plus">+</div>
+          <div class="cs-pill">Machine Learning</div>
+          <div class="cs-plus">+</div>
+          <div class="cs-pill">Real-Time Data</div>
+          <div class="cs-equals">=</div>
+          <div class="cs-result gradient-text">MindScope AI</div>
+        </div>
+      </div>
+      <div class="final-quote reveal delay-2">
+        <div class="quote-marks">"</div>
+        <p class="quote-text">This project shows how Artificial Intelligence can be used not just to build systems, but to <strong>improve human life, productivity, and mental well-being.</strong></p>
+        <div class="quote-marks closing">"</div>
+        <div class="quote-author">— MindScope AI Team</div>
+      </div>
+      <div class="conclusion-cards reveal delay-3">
+        <div class="conc-card">
+          <span class="conc-icon">🧠</span>
+          <span>Hybrid AI System</span>
+        </div>
+        <div class="conc-card">
+          <span class="conc-icon">📡</span>
+          <span>Real-Time Insights</span>
+        </div>
+        <div class="conc-card">
+          <span class="conc-icon">❤️</span>
+          <span>Mental Health Focus</span>
+        </div>
+        <div class="conc-card">
+          <span class="conc-icon">🚀</span>
+          <span>Production-Ready</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <span class="logo-icon">🧠</span>
+          <span class="logo-text">MindScope <span class="accent">AI</span></span>
+        </div>
+        <p class="footer-tagline">Student Well-being Redefined with Artificial Intelligence</p>
+        <p class="footer-credit">Final Year Project · Deep Learning & Machine Learning · 2024–2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
